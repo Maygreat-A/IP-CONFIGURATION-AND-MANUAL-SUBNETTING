@@ -409,10 +409,8 @@ Potential enhancements for future versions of this project include:
 Cisco-Enterprise-Network/
 │
 ├── README.md
-├── Enterprise-Network.pkt
-├── topology.png
-├── IP-Addressing-Plan.pdf
-└── Static-Routing-Configuration.pdf
+├── Networking course project.pkt
+├── Topology.png
 ```
 
 ---
