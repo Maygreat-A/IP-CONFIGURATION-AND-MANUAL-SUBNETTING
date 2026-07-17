@@ -1,4 +1,28 @@
-# IP-CONFIGURATION-AND-MANUAL-SUBNETTING
+
+# ENTERPRISE NETWORKING
+This repo contains my more advanced networking projects, my network design undergoes different stages as I improve the versions by implementing networking concepts.
+Each branch contains a different version with a specific concept implemented.
+The concepts are implemented in the order;
+
+Enterprise-Network
+
+main
+│
+├── Static Routing
+│
+├── vlan
+│
+├── acl-security
+│
+├── ospf
+│
+├── nat
+│
+├── ssh
+│
+└── ipv6
+
+**#MAIN - Static IP Configuration and Subnetting**
 A learning PT project where I subnet and configure a medium enterprise network manually.
 # Cisco Packet Tracer Enterprise Network Project
 
